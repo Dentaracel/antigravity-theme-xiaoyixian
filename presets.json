@@ -1,0 +1,35 @@
+{
+  "defaultPreset": "midnight-violet",
+  "presets": {
+    "midnight-violet": {
+      "name": "Midnight Violet",
+      "bgGradient": "linear-gradient(155deg, #090512 0%, #120924 48%, #1a0d33 100%)",
+      "glowPrimary": "rgba(168, 85, 247, 0.28)",
+      "glowSecondary": "rgba(124, 58, 237, 0.20)",
+      "starColor": "216, 180, 254",
+      "panelBg": "rgba(18, 10, 34, 0.68)",
+      "panelBorder": "rgba(167, 139, 250, 0.18)",
+      "accentColor": "#a855f7"
+    },
+    "obsidian-cyan": {
+      "name": "Obsidian Cyan",
+      "bgGradient": "linear-gradient(155deg, #060b14 0%, #0b1628 48%, #0f2038 100%)",
+      "glowPrimary": "rgba(56, 189, 248, 0.24)",
+      "glowSecondary": "rgba(14, 165, 233, 0.18)",
+      "starColor": "186, 230, 253",
+      "panelBg": "rgba(10, 18, 34, 0.68)",
+      "panelBorder": "rgba(56, 189, 248, 0.18)",
+      "accentColor": "#38bdf8"
+    },
+    "rose-dusk": {
+      "name": "Rose Dusk",
+      "bgGradient": "linear-gradient(155deg, #12060e 0%, #240c1b 48%, #331026 100%)",
+      "glowPrimary": "rgba(244, 114, 182, 0.24)",
+      "glowSecondary": "rgba(219, 39, 119, 0.18)",
+      "starColor": "251, 207, 232",
+      "panelBg": "rgba(28, 10, 22, 0.68)",
+      "panelBorder": "rgba(244, 114, 182, 0.18)",
+      "accentColor": "#f472b6"
+    }
+  }
+}
